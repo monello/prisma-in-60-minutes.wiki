@@ -15,3 +15,9 @@ This is the default generator and the one used 99% of the time.
 This is more self-explanatory:
 
 We are using "postgreSQL" and it needs a conenction string "url"
+
+### Schema Syntax
+* All tables must have an ìd field - The Prisma plugin wil actually prompt/warn you to do so
+* Designate a field as the id field using the `@id`
+* Set default values using `@default()`
+* Set and auto-increment default value using `autoincrement()`
