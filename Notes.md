@@ -21,3 +21,25 @@ We are using "postgreSQL" and it needs a conenction string "url"
 * Designate a field as the id field using the `@id`
 * Set default values using `@default()`
 * Set and auto-increment default value using `autoincrement()`
+
+## Prisma commands
+
+### Create and apply a new migration
+
+```bash
+npx prisma migrate dev --name initial_database
+```
+
+or just:
+
+```bash
+npx prisma migrate dev
+```
+
+For details see: [create initial schema and run first migration](https://github.com/monello/prisma-in-60-minutes/commit/8de47cc902ae0e4235e7ad82ed16bb5bf2ecc62a)
+
+### Regenerate the Prisma client
+
+```bash
+npx prisma generate
+```
