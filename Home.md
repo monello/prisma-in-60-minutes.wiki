@@ -1,0 +1,4 @@
+Welcome to the prisma-in-60-minutes wiki!
+
+## Resources
+* https://www.prisma.io/docs/getting-started/quickstart
