@@ -13,6 +13,8 @@ The Prisma extension gives a nice explanation when your model does not yet have 
 
 >Error validating model "User": Each model must have at least one unique criteria that has only required fields. Either mark a single field with `@id`, `@unique` or add a multi field criterion with `@@id([])` or `@@unique([])` to the model. 
 
+The Prisma documentation is very good so I'm not going to event attempt to make notes here :)
+
 ### Relevant commits
 
 * [create initial schema and run first migration](https://github.com/monello/prisma-in-60-minutes/commit/8de47cc902ae0e4235e7ad82ed16bb5bf2ecc62a)
