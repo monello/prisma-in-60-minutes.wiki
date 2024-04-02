@@ -1,4 +1,7 @@
-## Create table
+## Create table (model)
+
+Tables are called `models`
+
 
 ## Data types
 
