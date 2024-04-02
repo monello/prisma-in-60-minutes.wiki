@@ -16,4 +16,4 @@ The Prisma extension gives a nice explanation when your model does not yet have 
 ### Relevant commits
 
 * [create initial schema and run first migration](https://github.com/monello/prisma-in-60-minutes/commit/8de47cc902ae0e4235e7ad82ed16bb5bf2ecc62a)
-* [more details schema example including enum](https://github.com/monello/prisma-in-60-minutes/commit/716f5d9f27ea5e0e60bc0cfe243798636287d2d2)
+* [more detailed schema example including enum](https://github.com/monello/prisma-in-60-minutes/commit/716f5d9f27ea5e0e60bc0cfe243798636287d2d2)
