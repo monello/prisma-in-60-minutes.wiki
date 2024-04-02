@@ -9,7 +9,30 @@ Prisma will give you the required snippet to do this each time you generate or r
 
 ![image](https://github.com/monello/prisma-in-60-minutes/assets/187608/0a85d0f2-f216-4c27-a72f-4cfd6492bf28)
 
-```typescript
+```javascript
 import { PrismaClient } from '@prisma/client'
 const prisma = new PrismaClient()
+```
+
+
+## Querying the database
+
+Here is a very basic example of inserting a new user and [rinting it to the console.
+
+```javascript
+import { PrismaClient } from '@prisma/client';
+const prisma = new PrismaClient();
+
+async function main() {
+  const user = await prisma.user.create({ data: { name: "John" } });
+  console.log(user);
+}
+
+main()
+  .catch(e => {
+    console.error(e.message);
+  })
+  .finally((async () => {
+    await prisma.$disconnect();
+  }));
 ```
