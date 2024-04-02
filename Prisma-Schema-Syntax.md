@@ -15,6 +15,10 @@ The Prisma extension gives a nice explanation when your model does not yet have 
 
 * [create initial schema and run first migration](https://github.com/monello/prisma-in-60-minutes/commit/8de47cc902ae0e4235e7ad82ed16bb5bf2ecc62a)
 
+## Setting default values
+
+`@default()` for example: `@default(autoincrement())`
+
 ## Data types
 
 ## Unique keys
