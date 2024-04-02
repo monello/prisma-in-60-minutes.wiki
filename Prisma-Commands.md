@@ -38,10 +38,12 @@ The first time you run a prisma migration a few things happen:
    1. If the `migrations` folder does not yet exist, it will be created automatically
    2. The sub-folder name with include a timestamp and the name you provided. You can just type a sentence it will automatically convert space to underscores
    3. In this SQL file will be ALL the SQL in the variant that you need for your database provider (MySQL, PostgreSQL etc) to apply the changes that will align your database to the latest schema
-   4. It will run the SQL on your database
-   5. It will track what migration files have already been run so they won't get run again
 
+4. It will run the SQL on your database
+5. It will track what migration files have already been run so they won't get run again
 
+### Subsequent runs
+1. Only the steps required will be run, generate the migration SQL file, run it on your database and log the migration as complete
 
 
 ## Re-generate the Prisma client
