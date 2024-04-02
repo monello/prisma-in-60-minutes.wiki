@@ -2,6 +2,15 @@
 
 Tables are called `models`
 
+All models in Prisma must have an some form of unique identifier. This could be a single field or a combination of more than one field.
+
+The field does not have to be named "id", but you have to designate the field as an ID using the `@id` or `@unique` "key words".
+If you are defining a combination of fields you don't set thsi to the left of the field name, but rather belwo the fields as a block-level definition
+
+The Prisma extension gives a nice explanation when your model does not yet have an ID:
+
+>Error validating model "User": Each model must have at least one unique criteria that has only required fields. Either mark a single field with `@id`, `@unique` or add a multi field criterion with `@@id([])` or `@@unique([])` to the model. 
+
 ### Relevant commits
 
 * [create initial schema and run first migration](https://github.com/monello/prisma-in-60-minutes/commit/8de47cc902ae0e4235e7ad82ed16bb5bf2ecc62a)
