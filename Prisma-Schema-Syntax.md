@@ -4,7 +4,7 @@ Tables are called `models`
 
 All models in Prisma must have an some form of unique identifier. This could be a single field or a combination of more than one field.
 
-The field does not have to be named "id", but you have to designate the field as an ID using the `@id` or `@unique` "key words".
+The field does not have to be named "id", but you have to designate the field as an ID using the `@id` or `@unique` attribute.
 If you are defining a combination of fields you don't set thsi to the left of the field name, but rather belwo the fields as a block-level definition
 
 The Prisma extension gives a nice explanation when your model does not yet have an ID:
